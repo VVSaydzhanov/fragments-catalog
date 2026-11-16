@@ -1,0 +1,4423 @@
+{
+ "chapters": [
+  {
+   "id": "summer",
+   "title": [
+    "Лето",
+    "Summer"
+   ],
+   "music": "spring",
+   "hall": [
+    "sage",
+    "oak",
+    "white"
+   ],
+   "pictures": [
+    {
+     "k": "summer_01",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_01.jpg",
+     "t": [
+      "Подсолнухи",
+      "Sunflowers"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.735,
+     "blank": 0.0,
+     "pal": [
+      158,
+      166,
+      152,
+      150,
+      156,
+      132,
+      123,
+      110,
+      34,
+      126,
+      114,
+      33
+     ],
+     "story": [
+      "Подсолнухи поворачивают головы вслед за солнцем, пока молодые, — а взрослые смотрят на восток.",
+      "Young sunflowers turn their heads to follow the sun; grown ones face east."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_02",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_02.jpg",
+     "t": [
+      "Кораблики на речке",
+      "Toy Boats on the River"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.811,
+     "blank": 0.0,
+     "pal": [
+      124,
+      139,
+      110,
+      95,
+      113,
+      73,
+      95,
+      120,
+      109,
+      83,
+      103,
+      75
+     ],
+     "story": [
+      "Бумажные и деревянные кораблики плывут под мостик — кто первый доплывёт до ивы?",
+      "Paper and wooden boats sail under the little bridge — which one will reach the willow first?"
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_03",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_03.jpg",
+     "t": [
+      "Клубничное варенье",
+      "Strawberry Jam"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.805,
+     "blank": 0.0,
+     "pal": [
+      125,
+      145,
+      112,
+      88,
+      110,
+      79,
+      89,
+      87,
+      50,
+      99,
+      87,
+      63
+     ],
+     "story": [
+      "Ягоды с грядки, банки на столе и соломенная шляпа — значит, сегодня варят варенье.",
+      "Berries from the patch, jars on the table and a straw hat — it's jam-making day."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_04",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_04.jpg",
+     "t": [
+      "Дача с самоваром",
+      "The Dacha and the Samovar"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.841,
+     "blank": 0.0,
+     "pal": [
+      122,
+      133,
+      114,
+      87,
+      94,
+      72,
+      126,
+      122,
+      94,
+      93,
+      99,
+      59
+     ],
+     "story": [
+      "Гамак между яблонями и чай из самовара на веранде — лето на даче.",
+      "A hammock between apple trees and tea from the samovar on the veranda — summer at the dacha."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_05",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_05.jpg",
+     "t": [
+      "Мостки на озере",
+      "The Lake Pier"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.674,
+     "blank": 0.0,
+     "pal": [
+      154,
+      182,
+      184,
+      108,
+      134,
+      115,
+      80,
+      100,
+      93,
+      85,
+      118,
+      123
+     ],
+     "story": [
+      "Стрекозы садятся на кувшинки — самое тихое место летнего дня.",
+      "Dragonflies land on the water lilies — the quietest spot of a summer day."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_06",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_06.jpg",
+     "t": [
+      "Васильки во ржи",
+      "Cornflowers in the Rye"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.733,
+     "blank": 0.0,
+     "pal": [
+      183,
+      173,
+      132,
+      177,
+      173,
+      140,
+      132,
+      101,
+      52,
+      126,
+      113,
+      63
+     ],
+     "story": [
+      "Васильки и маки растут прямо в поле — синие и красные искры в золоте колосьев.",
+      "Cornflowers and poppies grow right in the field — blue and red sparks in the golden grain."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_07",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_07.jpg",
+     "t": [
+      "Сад с беседкой",
+      "Garden with a Gazebo"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.797,
+     "blank": 0.0,
+     "pal": [
+      122,
+      131,
+      119,
+      107,
+      121,
+      101,
+      82,
+      83,
+      61,
+      103,
+      104,
+      72
+     ],
+     "story": [
+      "Мальвы выше человеческого роста и розы на арке — старый сад в разгар лета.",
+      "Hollyhocks taller than a person and roses on the arch — an old garden at midsummer."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_08",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_08.jpg",
+     "t": [
+      "Альпийский луг",
+      "Alpine Meadow"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.699,
+     "blank": 0.0,
+     "pal": [
+      125,
+      149,
+      153,
+      128,
+      152,
+      155,
+      110,
+      113,
+      59,
+      111,
+      122,
+      60
+     ],
+     "story": [
+      "Коровы пасутся на горных лугах всё лето, а осенью их с праздником спускают в долину.",
+      "Cows graze the high meadows all summer and are brought down to the valley with a festival in autumn."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_09",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_09.jpg",
+     "t": [
+      "Огород и пугало",
+      "Kitchen Garden and Scarecrow"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.781,
+     "blank": 0.0,
+     "pal": [
+      144,
+      159,
+      143,
+      127,
+      141,
+      127,
+      78,
+      77,
+      49,
+      91,
+      104,
+      76
+     ],
+     "story": [
+      "Пугало стережёт помидоры, но вороны, кажется, его уже не боятся.",
+      "The scarecrow guards the tomatoes, though the crows no longer seem impressed."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_10",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_10.jpg",
+     "t": [
+      "Сад бабочек",
+      "Butterfly Garden"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.755,
+     "blank": 0.0,
+     "pal": [
+      112,
+      129,
+      101,
+      127,
+      147,
+      129,
+      112,
+      119,
+      82,
+      103,
+      106,
+      78
+     ],
+     "story": [
+      "Бабочки слетаются к фонтану и цветам — в саду их больше, чем гостей.",
+      "Butterflies gather at the fountain and flowers — there are more of them than guests."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_11",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_11.jpg",
+     "t": [
+      "Ягодная поляна",
+      "Berry Clearing"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.773,
+     "blank": 0.0,
+     "pal": [
+      61,
+      86,
+      68,
+      88,
+      110,
+      86,
+      68,
+      85,
+      54,
+      80,
+      88,
+      46
+     ],
+     "story": [
+      "Черника, земляника и белые грибы на одной поляне — лучшее место в летнем лесу.",
+      "Blueberries, wild strawberries and porcini in one clearing — the best spot in the summer woods."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_12",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_12.jpg",
+     "t": [
+      "Летний вечер в деревне",
+      "Summer Evening in the Village"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.59,
+     "blank": 0.0,
+     "pal": [
+      171,
+      140,
+      143,
+      180,
+      153,
+      152,
+      77,
+      63,
+      47,
+      114,
+      93,
+      72
+     ],
+     "story": [
+      "Небо розовеет, в окнах зажигается свет — длинный летний день подходит к концу.",
+      "The sky turns pink and the windows light up — the long summer day is ending."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "summer_13",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_13.jpg",
+     "t": [
+      "Луга в Сауре · Сислей",
+      "Sahurs Meadows in Morning Sun · Sisley"
+     ],
+     "w": 1024,
+     "h": 815,
+     "detail": 0.487,
+     "blank": 0.0,
+     "pal": [
+      83,
+      109,
+      116,
+      116,
+      142,
+      149,
+      61,
+      83,
+      64,
+      133,
+      128,
+      99
+     ],
+     "story": [
+      "Альфред Сислей, 1894. Утреннее солнце над лугами у Сены — Сислей всю жизнь писал почти только пейзажи.",
+      "Alfred Sisley, 1894. Morning sun over meadows by the Seine — Sisley painted almost nothing but landscapes all his life."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437683"
+    },
+    {
+     "k": "summer_14",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_14.jpg",
+     "t": [
+      "Летние цветы · Фантен-Латур",
+      "Summer Flowers · Fantin-Latour"
+     ],
+     "w": 1024,
+     "h": 839,
+     "detail": 0.512,
+     "blank": 0.233,
+     "pal": [
+      133,
+      111,
+      72,
+      134,
+      106,
+      64,
+      106,
+      85,
+      55,
+      76,
+      55,
+      34
+     ],
+     "story": [
+      "Анри Фантен-Латур, 1880. Его букеты так любили в Англии, что он писал их сотнями.",
+      "Henri Fantin-Latour, 1880. His bouquets were so loved in England that he painted them by the hundred."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/438031"
+    },
+    {
+     "k": "summer_15",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_15.jpg",
+     "t": [
+      "Оливы · Ван Гог",
+      "Olive Trees · Van Gogh"
+     ],
+     "w": 1024,
+     "h": 817,
+     "detail": 0.752,
+     "blank": 0.0,
+     "pal": [
+      131,
+      138,
+      118,
+      132,
+      138,
+      118,
+      107,
+      88,
+      61,
+      108,
+      88,
+      55
+     ],
+     "story": [
+      "Винсент Ван Гог, 1889. В Сен-Реми он написал целую серию олив — с крученой листвой и движущейся землёй.",
+      "Vincent van Gogh, 1889. In Saint-Rémy he painted a whole series of olive groves with twisting leaves and moving earth."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437998"
+    },
+    {
+     "k": "summer_16",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_16.jpg",
+     "t": [
+      "Жатва в Понтуазе · Писсарро",
+      "The Harvest, Pontoise · Pissarro"
+     ],
+     "w": 1024,
+     "h": 851,
+     "detail": 0.662,
+     "blank": 0.0,
+     "pal": [
+      95,
+      114,
+      101,
+      88,
+      104,
+      88,
+      100,
+      100,
+      76,
+      89,
+      97,
+      72
+     ],
+     "story": [
+      "Камиль Писсарро, 1881. Крестьяне собирают урожай на склоне — Писсарро любил писать сельский труд.",
+      "Camille Pissarro, 1881. Peasants harvesting on a hillside — Pissarro loved painting rural work."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/459108"
+    },
+    {
+     "k": "summer_17",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_17.jpg",
+     "t": [
+      "Холмы у залива Мулен-Юэ · Ренуар",
+      "Hills around Moulin Huet Bay · Renoir"
+     ],
+     "w": 1024,
+     "h": 737,
+     "detail": 0.693,
+     "blank": 0.0,
+     "pal": [
+      125,
+      133,
+      116,
+      117,
+      133,
+      112,
+      89,
+      96,
+      66,
+      79,
+      91,
+      65
+     ],
+     "story": [
+      "Огюст Ренуар, 1883. Летняя поездка на остров Гернси: зелёные холмы, цветы и кусочек синего моря.",
+      "Auguste Renoir, 1883. A summer trip to Guernsey: green hills, flowers and a glimpse of blue sea."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437431"
+    },
+    {
+     "k": "summer_18",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_18.jpg",
+     "t": [
+      "Цветущий сад · Ван Гог",
+      "The Flowering Orchard · Van Gogh"
+     ],
+     "w": 764,
+     "h": 1024,
+     "detail": 0.707,
+     "blank": 0.0,
+     "pal": [
+      104,
+      105,
+      76,
+      117,
+      113,
+      87,
+      67,
+      70,
+      28,
+      83,
+      82,
+      39
+     ],
+     "story": [
+      "Винсент Ван Гог, 1888. Весной и летом в Арле он писал цветущие сады один за другим.",
+      "Vincent van Gogh, 1888. In Arles he painted blossoming orchards one after another."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436527"
+    },
+    {
+     "k": "summer_19",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_19.jpg",
+     "t": [
+      "Семья Моне в саду · Мане",
+      "The Monet Family in Their Garden · Manet"
+     ],
+     "w": 1024,
+     "h": 645,
+     "detail": 0.509,
+     "blank": 0.0,
+     "pal": [
+      68,
+      79,
+      62,
+      73,
+      83,
+      66,
+      71,
+      82,
+      60,
+      77,
+      101,
+      81
+     ],
+     "story": [
+      "Эдуар Мане, 1874. Камилла и маленький Жан Моне отдыхают на траве, а сам Клод Моне возится с садом.",
+      "Édouard Manet, 1874. Camille and little Jean Monet rest on the grass while Claude Monet tends the garden."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436965"
+    },
+    {
+     "k": "summer_20",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/summer_20.jpg",
+     "t": [
+      "На пляже · Ренуар",
+      "Figures on the Beach · Renoir"
+     ],
+     "w": 1024,
+     "h": 858,
+     "detail": 0.409,
+     "blank": 0.0,
+     "pal": [
+      84,
+      120,
+      132,
+      94,
+      126,
+      132,
+      115,
+      123,
+      107,
+      125,
+      125,
+      102
+     ],
+     "story": [
+      "Огюст Ренуар, 1890. Морской ветер, белые паруса и лёгкие летние платья.",
+      "Auguste Renoir, 1890. Sea breeze, white sails and light summer dresses."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/459109"
+    }
+   ],
+   "levels": [
+    {
+     "cols": 8,
+     "dust": 14,
+     "key": "summer_01",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 57,
+     "rot": 3,
+     "rows": 7,
+     "seed": 2383632,
+     "twins": [
+      1,
+      3
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 14,
+     "key": "summer_13",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 52,
+     "rot": 1,
+     "rows": 7,
+     "seed": 2391551
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_17",
+     "par": 61,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2399470,
+     "twins": [
+      3,
+      6
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_06",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 62,
+     "rows": 8,
+     "seed": 2407389,
+     "twins": [
+      0,
+      3
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "summer_09",
+     "limit": 138,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 67,
+     "rows": 9,
+     "seed": 2415308,
+     "trial": true,
+     "twins": [
+      1,
+      3
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 14,
+     "key": "summer_20",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 54,
+     "rows": 7,
+     "seed": 2423227,
+     "twins": [
+      5,
+      7
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_12",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 58,
+     "rows": 8,
+     "seed": 2431146,
+     "twins": [
+      4,
+      7
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_08",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 63,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2439065
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_10",
+     "par": 63,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2446984
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "summer_03",
+     "limit": 136,
+     "par": 66,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2454903,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_19",
+     "par": 60,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2462822
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_16",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 66,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2470741
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_18",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 60,
+     "rows": 8,
+     "seed": 2478660
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_11",
+     "par": 59,
+     "rows": 8,
+     "seed": 2486579,
+     "twins": [
+      2,
+      16
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "summer_04",
+     "limit": 130,
+     "par": 63,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2494498,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_14",
+     "par": 58,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2502417
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_05",
+     "par": 63,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2510336
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "summer_15",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 62,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2518255,
+     "twins": [
+      59,
+      61
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "summer_07",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 72,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2526174,
+     "twins": [
+      0,
+      13
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "summer_02",
+     "limit": 138,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 67,
+     "rot": 2,
+     "rows": 9,
+     "seed": 2534093,
+     "trial": true
+    }
+   ]
+  },
+  {
+   "id": "rus2",
+   "title": [
+    "Русские мастера",
+    "Russian Masters"
+   ],
+   "music": "russian",
+   "hall": [
+    "burgundy",
+    "herringbone",
+    "gilt"
+   ],
+   "pictures": [
+    {
+     "k": "rus2_01",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_01.jpg",
+     "t": [
+      "Дубовая роща · Шишкин",
+      "Oak Grove · Shishkin"
+     ],
+     "w": 1024,
+     "h": 647,
+     "detail": 0.901,
+     "blank": 0.0,
+     "pal": [
+      82,
+      81,
+      63,
+      116,
+      120,
+      107,
+      102,
+      102,
+      70,
+      101,
+      96,
+      68
+     ],
+     "story": [
+      "Иван Шишкин, 1887. Его называли «царём леса»: он писал деревья так точно, что по картине можно изучать ботанику — видна каждая трещина коры.",
+      "Ivan Shishkin, 1887. He was called the 'king of the forest': his trees are so precise you could study botany from them, down to every crack in the bark."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Ivan_Ivanovich_Shishkin_-_Oak_Grove,_1887.jpg"
+    },
+    {
+     "k": "rus2_02",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_02.jpg",
+     "t": [
+      "Берёзовая роща · Левитан",
+      "Birch Grove · Levitan"
+     ],
+     "w": 1024,
+     "h": 594,
+     "detail": 0.893,
+     "blank": 0.0,
+     "pal": [
+      106,
+      110,
+      82,
+      111,
+      113,
+      88,
+      79,
+      89,
+      65,
+      77,
+      81,
+      64
+     ],
+     "story": [
+      "Исаак Левитан, 1885–1889. Солнце пробивается сквозь листву и ложится на траву пятнами — Левитан работал над этой рощей несколько лет.",
+      "Isaac Levitan, 1885–1889. Sunlight breaks through the leaves and falls on the grass in patches — Levitan worked on this grove for several years."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:1885-1889_Birkenhain.jpg"
+    },
+    {
+     "k": "rus2_03",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_03.jpg",
+     "t": [
+      "Вечерний звон · Левитан",
+      "Evening Bells · Levitan"
+     ],
+     "w": 1024,
+     "h": 820,
+     "detail": 0.416,
+     "blank": 0.033,
+     "pal": [
+      198,
+      197,
+      176,
+      212,
+      202,
+      179,
+      125,
+      119,
+      96,
+      129,
+      123,
+      95
+     ],
+     "story": [
+      "Исаак Левитан, 1892. Монастырь на другом берегу, лодка с людьми спешит к вечерней службе — кажется, звон слышен через реку.",
+      "Isaac Levitan, 1892. A monastery across the river and a boat hurrying to the evening service — you can almost hear the bells over the water."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Levitan_Evening_bells_1892.jpg"
+    },
+    {
+     "k": "rus2_04",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_04.jpg",
+     "t": [
+      "Свежий ветер. Волга · Левитан",
+      "Fresh Wind. The Volga · Levitan"
+     ],
+     "w": 1000,
+     "h": 579,
+     "detail": 0.432,
+     "blank": 0.0,
+     "pal": [
+      187,
+      210,
+      222,
+      169,
+      193,
+      218,
+      167,
+      174,
+      186,
+      151,
+      131,
+      130
+     ],
+     "story": [
+      "Исаак Левитан, 1895. Одна из самых радостных его картин: синяя вода, белые облака и расписные баржи под парусами.",
+      "Isaac Levitan, 1895. One of his most joyful paintings: blue water, white clouds and painted barges under sail."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:FreshWindOfLevitan.jpg"
+    },
+    {
+     "k": "rus2_05",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_05.jpg",
+     "t": [
+      "Летний вечер · Левитан",
+      "Summer Evening · Levitan"
+     ],
+     "w": 1024,
+     "h": 697,
+     "detail": 0.214,
+     "blank": 0.4,
+     "pal": [
+      180,
+      181,
+      169,
+      189,
+      186,
+      171,
+      41,
+      45,
+      29,
+      61,
+      58,
+      36
+     ],
+     "story": [
+      "Исаак Левитан, 1900. Одна из последних его работ: дорога к околице, закатное солнце на макушках деревьев.",
+      "Isaac Levitan, 1900. One of his last works: a road to the village gate and the setting sun on the treetops."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80.jpg"
+    },
+    {
+     "k": "rus2_06",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_06.jpg",
+     "t": [
+      "Берёзовая роща · Куинджи",
+      "Birch Grove · Kuindzhi"
+     ],
+     "w": 1024,
+     "h": 645,
+     "detail": 0.758,
+     "blank": 0.0,
+     "pal": [
+      90,
+      99,
+      63,
+      106,
+      116,
+      86,
+      71,
+      76,
+      49,
+      95,
+      100,
+      67
+     ],
+     "story": [
+      "Архип Куинджи, 1879. Куинджи был мастером света: на выставке зрители заглядывали за холст — искали спрятанную лампу.",
+      "Arkhip Kuindzhi, 1879. Kuindzhi was a master of light: viewers at his exhibitions would look behind the canvas for a hidden lamp."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:0828Ha._Kuindzhi_A.I._Birch_Grove,_1879.jpg"
+    },
+    {
+     "k": "rus2_07",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_07.jpg",
+     "t": [
+      "Бабушкин сад · Поленов",
+      "Grandmother's Garden · Polenov"
+     ],
+     "w": 1024,
+     "h": 909,
+     "detail": 0.847,
+     "blank": 0.0,
+     "pal": [
+      142,
+      139,
+      127,
+      140,
+      135,
+      121,
+      142,
+      140,
+      116,
+      98,
+      101,
+      76
+     ],
+     "story": [
+      "Василий Поленов, 1878. Написана в том же году и в тех же арбатских переулках, что и знаменитый «Московский дворик».",
+      "Vasily Polenov, 1878. Painted the same year and in the same Arbat lanes as his famous 'Moscow Courtyard'."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Wassilij_Dimitriewitsch_Polenow_001.jpg"
+    },
+    {
+     "k": "rus2_08",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_08.jpg",
+     "t": [
+      "Золотая осень · Поленов",
+      "Golden Autumn · Polenov"
+     ],
+     "w": 1024,
+     "h": 626,
+     "detail": 0.726,
+     "blank": 0.0,
+     "pal": [
+      129,
+      132,
+      119,
+      147,
+      137,
+      118,
+      129,
+      107,
+      55,
+      93,
+      76,
+      38
+     ],
+     "story": [
+      "Василий Поленов, 1893. Ока возле усадьбы, которую художник построил себе на высоком берегу, — сейчас там музей «Поленово».",
+      "Vasily Polenov, 1893. The Oka river near the estate he built on its high bank — today it is the Polenovo museum."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Zolotaja_osen_by_Vasiliy_Polenov.jpg"
+    },
+    {
+     "k": "rus2_09",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_09.jpg",
+     "t": [
+      "Оттепель · Васильев",
+      "The Thaw · Vasilyev"
+     ],
+     "w": 1024,
+     "h": 479,
+     "detail": 0.688,
+     "blank": 0.033,
+     "pal": [
+      161,
+      143,
+      124,
+      161,
+      140,
+      119,
+      199,
+      156,
+      95,
+      189,
+      149,
+      97
+     ],
+     "story": [
+      "Фёдор Васильев, 1871. Художник прожил всего 23 года, но его «Оттепель» стала одной из главных картин русского пейзажа.",
+      "Fyodor Vasilyev, 1871. He lived only 23 years, yet 'The Thaw' became one of the key works of Russian landscape painting."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Fyodor_Vasilyev_Thaw_Study_cat159_ed.jpg"
+    },
+    {
+     "k": "rus2_10",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_10.jpg",
+     "t": [
+      "Мокрый луг · Васильев",
+      "Wet Meadow · Vasilyev"
+     ],
+     "w": 1024,
+     "h": 630,
+     "detail": 0.369,
+     "blank": 0.033,
+     "pal": [
+      214,
+      208,
+      171,
+      173,
+      166,
+      154,
+      134,
+      121,
+      78,
+      101,
+      90,
+      58
+     ],
+     "story": [
+      "Фёдор Васильев, 1872. Написан в Ялте по памяти: больной художник вспоминал русский луг после грозы.",
+      "Fyodor Vasilyev, 1872. Painted from memory in Yalta: the ailing artist recalled a Russian meadow after a storm."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Fedor_Vasilyev_-_%D0%9C%D0%BE%D0%BA%D1%80%D1%8B%D0%B9_%D0%BB%D1%83%D0%B3_-_Google_Art_Project.jpg"
+    },
+    {
+     "k": "rus2_11",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_11.jpg",
+     "t": [
+      "Радуга · Айвазовский",
+      "The Rainbow · Aivazovsky"
+     ],
+     "w": 1024,
+     "h": 798,
+     "detail": 0.378,
+     "blank": 0.0,
+     "pal": [
+      154,
+      168,
+      172,
+      203,
+      202,
+      196,
+      169,
+      168,
+      144,
+      140,
+      144,
+      135
+     ],
+     "story": [
+      "Иван Айвазовский, 1873. Шторм, тонущий корабль и спасительная радуга — море он писал без натуры, по памяти.",
+      "Ivan Aivazovsky, 1873. A storm, a sinking ship and a rainbow of hope — he always painted the sea from memory."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_(%D0%93%D0%B0%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)_%D0%98%D0%B2%D0%B0%D0%BD_(%D0%9E%D0%B3%D0%B0%D0%BD%D0%B5%D1%81)_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0.jpg"
+    },
+    {
+     "k": "rus2_12",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_12.jpg",
+     "t": [
+      "Стрекоза · Репин",
+      "Dragonfly · Repin"
+     ],
+     "w": 774,
+     "h": 1024,
+     "detail": 0.399,
+     "blank": 0.0,
+     "pal": [
+      159,
+      149,
+      138,
+      128,
+      129,
+      130,
+      138,
+      127,
+      103,
+      129,
+      122,
+      103
+     ],
+     "story": [
+      "Илья Репин, 1884. Портрет дочери Веры: ей двенадцать, она сидит на жерди забора, а за спиной летнее небо.",
+      "Ilya Repin, 1884. A portrait of his daughter Vera, aged twelve, perched on a fence rail against the summer sky."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Dragonfly._Painter%27s_daughter_portrait_-_Google_Art_Project.jpg"
+    },
+    {
+     "k": "rus2_13",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_13.jpg",
+     "t": [
+      "Охотники на привале · Перов",
+      "Hunters at Rest · Perov"
+     ],
+     "w": 1024,
+     "h": 666,
+     "detail": 0.641,
+     "blank": 0.0,
+     "pal": [
+      168,
+      145,
+      108,
+      173,
+      151,
+      119,
+      103,
+      79,
+      54,
+      104,
+      73,
+      50
+     ],
+     "story": [
+      "Василий Перов, 1871. Старый охотник рассказывает небылицы, молодой слушает с восторгом, а третий только усмехается.",
+      "Vasily Perov, 1871. The old hunter spins tall tales, the young one listens in awe, and the third just grins."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg"
+    },
+    {
+     "k": "rus2_14",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_14.jpg",
+     "t": [
+      "Витязь на распутье · Васнецов",
+      "Knight at the Crossroads · Vasnetsov"
+     ],
+     "w": 1024,
+     "h": 568,
+     "detail": 0.547,
+     "blank": 0.0,
+     "pal": [
+      134,
+      109,
+      108,
+      157,
+      131,
+      118,
+      72,
+      55,
+      48,
+      69,
+      52,
+      44
+     ],
+     "story": [
+      "Виктор Васнецов, 1882. «Направо пойдёшь — коня потеряешь…» — витязь задумался у камня с надписью.",
+      "Viktor Vasnetsov, 1882. 'Go right and lose your horse…' — the knight ponders the inscribed stone."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Victor_Vasnetsov_-_Knight_at_the_Crossroads_-_Google_Art_Project.jpg"
+    },
+    {
+     "k": "rus2_15",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_15.jpg",
+     "t": [
+      "Ковёр-самолёт · Васнецов",
+      "The Flying Carpet · Vasnetsov"
+     ],
+     "w": 1024,
+     "h": 563,
+     "detail": 0.348,
+     "blank": 0.1,
+     "pal": [
+      193,
+      180,
+      169,
+      211,
+      204,
+      185,
+      133,
+      130,
+      117,
+      106,
+      109,
+      100
+     ],
+     "story": [
+      "Виктор Васнецов, 1880. Иван-царевич везёт Жар-птицу. Картину заказал Савва Мамонтов для конторы железной дороги.",
+      "Viktor Vasnetsov, 1880. Ivan Tsarevich carries the Firebird. Savva Mamontov commissioned it for a railway office."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_samolet.jpg"
+    },
+    {
+     "k": "rus2_16",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_16.jpg",
+     "t": [
+      "Девочка с персиками · Серов",
+      "Girl with Peaches · Serov"
+     ],
+     "w": 910,
+     "h": 1024,
+     "detail": 0.635,
+     "blank": 0.0,
+     "pal": [
+      139,
+      120,
+      102,
+      138,
+      117,
+      86,
+      137,
+      112,
+      92,
+      138,
+      111,
+      87
+     ],
+     "story": [
+      "Валентин Серов, 1887. Вера Мамонтова, одиннадцать лет, в усадьбе Абрамцево. Позировать ей пришлось больше месяца.",
+      "Valentin Serov, 1887. Vera Mamontova, aged eleven, at the Abramtsevo estate. She had to sit for over a month."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Valentin_Serov_-_%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D1%81_%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%92.%D0%A1.%D0%9C%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%BE%D0%B9_-_Google_Art_Project.jpg"
+    },
+    {
+     "k": "rus2_17",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_17.jpg",
+     "t": [
+      "Ярмарка · Кустодиев",
+      "The Fair · Kustodiev"
+     ],
+     "w": 1024,
+     "h": 772,
+     "detail": 0.595,
+     "blank": 0.1,
+     "pal": [
+      191,
+      208,
+      209,
+      173,
+      188,
+      189,
+      91,
+      89,
+      67,
+      110,
+      111,
+      98
+     ],
+     "story": [
+      "Борис Кустодиев, 1906. Пёстрая провинциальная ярмарка — Кустодиев любил купеческую Русь с её праздниками и яркими платками.",
+      "Boris Kustodiev, 1906. A bright provincial fair — Kustodiev loved old merchant Russia with its festivals and colourful shawls."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Fair_(Kustodiev).jpg"
+    },
+    {
+     "k": "rus2_18",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_18.jpg",
+     "t": [
+      "На пашне. Весна · Венецианов",
+      "Spring. On the Ploughed Field · Venetsianov"
+     ],
+     "w": 1024,
+     "h": 750,
+     "detail": 0.446,
+     "blank": 0.133,
+     "pal": [
+      215,
+      206,
+      175,
+      215,
+      207,
+      176,
+      108,
+      82,
+      49,
+      108,
+      87,
+      53
+     ],
+     "story": [
+      "Алексей Венецианов, 1820-е. Крестьянка в нарядном сарафане ведёт лошадей по пашне, а у края поля играет ребёнок.",
+      "Alexei Venetsianov, 1820s. A peasant woman in a festive sarafan leads the horses across the field while her child plays at the edge."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Aleksey_Venetsianov_-_%D0%9D%D0%B0_%D0%BF%D0%B0%D1%88%D0%BD%D0%B5._%D0%92%D0%B5%D1%81%D0%BD%D0%B0_-_Google_Art_Project.jpg"
+    },
+    {
+     "k": "rus2_19",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_19.jpg",
+     "t": [
+      "Дети, бегущие от грозы · Маковский",
+      "Children Running from the Storm · Makovsky"
+     ],
+     "w": 613,
+     "h": 1024,
+     "detail": 0.522,
+     "blank": 0.0,
+     "pal": [
+      173,
+      175,
+      173,
+      162,
+      164,
+      156,
+      73,
+      71,
+      48,
+      71,
+      63,
+      43
+     ],
+     "story": [
+      "Константин Маковский, 1872. Девочка несёт братишку через ручей, а за спиной уже темнеет небо.",
+      "Konstantin Makovsky, 1872. A girl carries her little brother across a stream as the sky darkens behind them."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_-_Children_running_from_a_thunderstorm_-_1872.jpg"
+    },
+    {
+     "k": "rus2_20",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/rus2_20.jpg",
+     "t": [
+      "Взятие снежного городка · Суриков",
+      "Taking the Snow Fortress · Surikov"
+     ],
+     "w": 1024,
+     "h": 538,
+     "detail": 0.561,
+     "blank": 0.1,
+     "pal": [
+      114,
+      104,
+      101,
+      130,
+      120,
+      113,
+      148,
+      134,
+      126,
+      143,
+      132,
+      123
+     ],
+     "story": [
+      "Василий Суриков, 1891. Сибирская масленичная забава: всадник прорывается сквозь снежную крепость под крики толпы.",
+      "Vasily Surikov, 1891. A Siberian Shrovetide game: a rider breaks through a snow fortress as the crowd cheers."
+     ],
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Vasily_Surikov_-_Taking_a_Snow_Town_-_Google_Art_Project.jpg"
+    }
+   ],
+   "levels": [
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_01",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 65,
+     "rows": 8,
+     "seed": 2542012
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_15",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 61,
+     "rows": 8,
+     "seed": 2549931
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_18",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 65,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2557850
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "rus2_20",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 75,
+     "rot": 2,
+     "rows": 9,
+     "seed": 2565769
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "rus2_02",
+     "limit": 140,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 68,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2573688,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "key": "rus2_05",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 46,
+     "rot": 3,
+     "rows": 7,
+     "seed": 2581607
+    },
+    {
+     "cols": 8,
+     "key": "rus2_12",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 53,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2589526
+    },
+    {
+     "cols": 7,
+     "key": "rus2_19",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 59,
+     "rot": 3,
+     "rows": 10,
+     "seed": 2597445
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "rus2_16",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 67,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2605364
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "rus2_07",
+     "limit": 142,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 69,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2613283,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_10",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 59,
+     "rot": 3,
+     "rows": 8,
+     "seed": 2621202
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_03",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 62,
+     "rot": 3,
+     "rows": 8,
+     "seed": 2629121
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "rus2_14",
+     "par": 74,
+     "rows": 9,
+     "seed": 2637040
+    },
+    {
+     "cols": 8,
+     "key": "rus2_06",
+     "par": 60,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2644959
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "rus2_08",
+     "limit": 128,
+     "par": 62,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2652878,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_11",
+     "par": 61,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2660797
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "rus2_04",
+     "par": 64,
+     "rows": 8,
+     "seed": 2668716,
+     "twins": [
+      2,
+      11
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "rus2_17",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 70,
+     "rows": 9,
+     "seed": 2676635,
+     "twins": [
+      1,
+      5
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "rus2_09",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 70,
+     "rows": 9,
+     "seed": 2684554
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "rus2_13",
+     "limit": 130,
+     "par": 63,
+     "rows": 9,
+     "seed": 2692473,
+     "trial": true
+    }
+   ]
+  },
+  {
+   "id": "dogs",
+   "title": [
+    "Собаки",
+    "Dogs"
+   ],
+   "music": "animals",
+   "hall": [
+    "ochre",
+    "oak",
+    "walnut"
+   ],
+   "pictures": [
+    {
+     "k": "dogs_01",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_01.jpg",
+     "t": [
+      "Ретривер на крыльце",
+      "Retriever on the Porch"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.828,
+     "blank": 0.0,
+     "pal": [
+      120,
+      113,
+      85,
+      148,
+      148,
+      119,
+      108,
+      87,
+      61,
+      118,
+      104,
+      83
+     ],
+     "story": [
+      "Хозяйка поливает цветы, а ретривер охраняет лейку. Очень ответственная работа.",
+      "She waters the flowers, the retriever guards the watering can. A very serious job."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_02",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_02.jpg",
+     "t": [
+      "Корги на лугу",
+      "Corgi in the Meadow"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.786,
+     "blank": 0.0,
+     "pal": [
+      135,
+      137,
+      96,
+      126,
+      128,
+      86,
+      91,
+      95,
+      53,
+      104,
+      109,
+      61
+     ],
+     "story": [
+      "Короткие лапы — не помеха, если впереди целый луг ромашек.",
+      "Short legs are no problem when there's a whole meadow of daisies ahead."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_03",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_03.jpg",
+     "t": [
+      "Такса и тыквы",
+      "Dachshund and Pumpkins"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.836,
+     "blank": 0.0,
+     "pal": [
+      120,
+      110,
+      71,
+      116,
+      113,
+      74,
+      120,
+      98,
+      49,
+      100,
+      85,
+      43
+     ],
+     "story": [
+      "Такса проверяет урожай: тыквы на месте, листья шуршат, осень удалась.",
+      "The dachshund inspects the harvest: pumpkins counted, leaves rustling, autumn approved."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_04",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_04.jpg",
+     "t": [
+      "Хаски и санки",
+      "Husky and the Sled"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.821,
+     "blank": 0.0,
+     "pal": [
+      130,
+      147,
+      164,
+      127,
+      144,
+      159,
+      160,
+      170,
+      181,
+      159,
+      161,
+      166
+     ],
+     "story": [
+      "Санки готовы, снег свежий — хаски ждёт только команды «вперёд!».",
+      "Sled ready, fresh snow — the husky is just waiting for the word 'go!'."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_05",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_05.jpg",
+     "t": [
+      "Бигль в саду",
+      "Beagle in the Orchard"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.854,
+     "blank": 0.0,
+     "pal": [
+      95,
+      106,
+      79,
+      108,
+      116,
+      85,
+      99,
+      97,
+      58,
+      114,
+      105,
+      59
+     ],
+     "story": [
+      "У бигля нюх в десятки раз острее нашего — яблоко он найдёт даже в густой траве.",
+      "A beagle's nose is many times sharper than ours — it will find an apple in the tallest grass."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_06",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_06.jpg",
+     "t": [
+      "Бордер-колли и овцы",
+      "Border Collie and Sheep"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.682,
+     "blank": 0.0,
+     "pal": [
+      154,
+      161,
+      129,
+      156,
+      160,
+      122,
+      105,
+      101,
+      50,
+      98,
+      103,
+      60
+     ],
+     "story": [
+      "Бордер-колли считают одной из самых умных пород: стадо слушается её с одного взгляда.",
+      "Border collies are counted among the smartest breeds: the flock obeys a single look."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_07",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_07.jpg",
+     "t": [
+      "Спаниель у озера",
+      "Spaniel by the Lake"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.765,
+     "blank": 0.0,
+     "pal": [
+      154,
+      169,
+      159,
+      117,
+      124,
+      99,
+      109,
+      112,
+      85,
+      91,
+      109,
+      100
+     ],
+     "story": [
+      "Спаниель любит воду: ещё минута — и он сам поплывёт за лодкой.",
+      "Spaniels love water: one more minute and he'll swim after the boat himself."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_08",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_08.jpg",
+     "t": [
+      "Щенки в корзинке",
+      "Puppies in a Basket"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.838,
+     "blank": 0.0,
+     "pal": [
+      141,
+      116,
+      89,
+      125,
+      104,
+      85,
+      123,
+      100,
+      85,
+      122,
+      94,
+      74
+     ],
+     "story": [
+      "Три щенка, одна корзинка и бабушкино лоскутное одеяло — самое уютное место на кухне.",
+      "Three puppies, one basket and grandma's patchwork quilt — the coziest spot in the kitchen."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_09",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_09.jpg",
+     "t": [
+      "Сиба-ину и сакура",
+      "Shiba Inu and Sakura"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.881,
+     "blank": 0.0,
+     "pal": [
+      142,
+      112,
+      119,
+      161,
+      143,
+      137,
+      104,
+      103,
+      79,
+      107,
+      106,
+      76
+     ],
+     "story": [
+      "Сиба-ину — древняя японская порода. Под цветущей сакурой она улыбается особенно довольно.",
+      "The Shiba Inu is an ancient Japanese breed — and it smiles extra wide under the cherry blossoms."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_10",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_10.jpg",
+     "t": [
+      "Сенбернар у шале",
+      "St. Bernard by the Chalet"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.791,
+     "blank": 0.0,
+     "pal": [
+      108,
+      114,
+      112,
+      89,
+      84,
+      69,
+      110,
+      112,
+      76,
+      100,
+      95,
+      62
+     ],
+     "story": [
+      "Сенбернары веками спасали путников в Альпах — а в свободное время охраняют дрова.",
+      "St. Bernards rescued travellers in the Alps for centuries — and guard the firewood in their spare time."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_11",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_11.jpg",
+     "t": [
+      "Терьер на огороде",
+      "Terrier in the Garden"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.836,
+     "blank": 0.0,
+     "pal": [
+      116,
+      131,
+      98,
+      102,
+      113,
+      80,
+      90,
+      96,
+      64,
+      104,
+      88,
+      64
+     ],
+     "story": [
+      "Джек-рассел помогает копать грядку. Морковь, правда, теперь не там, где её сажали.",
+      "The Jack Russell helps dig the bed. The carrots just aren't where they were planted anymore."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_12",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_12.jpg",
+     "t": [
+      "Лабрадор на пляже",
+      "Labrador on the Beach"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.681,
+     "blank": 0.0,
+     "pal": [
+      169,
+      189,
+      196,
+      160,
+      156,
+      145,
+      189,
+      159,
+      127,
+      174,
+      141,
+      108
+     ],
+     "story": [
+      "Замок из песка построен, ракушки собраны — лабрадор готов к заплыву.",
+      "Sand castle built, shells collected — the labrador is ready for a swim."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_13",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_13.jpg",
+     "t": [
+      "Мопс в библиотеке",
+      "Pug in the Library"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.793,
+     "blank": 0.0,
+     "pal": [
+      102,
+      89,
+      68,
+      106,
+      84,
+      65,
+      100,
+      78,
+      61,
+      99,
+      78,
+      63
+     ],
+     "story": [
+      "Мопс занял лучшее кресло и делает вид, что читает. На самом деле он ждёт печенье.",
+      "The pug took the best armchair and pretends to read. Actually, he's waiting for a biscuit."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_14",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_14.jpg",
+     "t": [
+      "Пастушья собака на ферме",
+      "Sheepdog on the Farm"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.788,
+     "blank": 0.0,
+     "pal": [
+      143,
+      140,
+      116,
+      137,
+      117,
+      101,
+      137,
+      106,
+      63,
+      128,
+      107,
+      75
+     ],
+     "story": [
+      "Куры давно поняли: с этой лохматой собакой спорить бесполезно.",
+      "The hens figured it out long ago: there's no arguing with this shaggy dog."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_15",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_15.jpg",
+     "t": [
+      "Дворняга у камина",
+      "Mutt by the Fireplace"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.783,
+     "blank": 0.0,
+     "pal": [
+      111,
+      87,
+      76,
+      81,
+      58,
+      42,
+      91,
+      63,
+      48,
+      114,
+      79,
+      55
+     ],
+     "story": [
+      "Самый главный пёс в доме — тот, что спит у огня и никуда не торопится.",
+      "The most important dog in the house is the one asleep by the fire, in no hurry at all."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_16",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_16.jpg",
+     "t": [
+      "Кокер у беседки",
+      "Cocker by the Gazebo"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.908,
+     "blank": 0.0,
+     "pal": [
+      130,
+      118,
+      85,
+      136,
+      125,
+      96,
+      131,
+      105,
+      57,
+      155,
+      126,
+      64
+     ],
+     "story": [
+      "Кокер-спаниель среди роз — уши у него почти такие же пышные, как цветы.",
+      "A cocker spaniel among the roses — its ears are almost as lush as the flowers."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:dog_22"
+    },
+    {
+     "k": "dogs_17",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_17.jpg",
+     "t": [
+      "Сеттер в осеннем парке",
+      "Setter in the Autumn Park"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.724,
+     "blank": 0.0,
+     "pal": [
+      199,
+      150,
+      102,
+      208,
+      162,
+      115,
+      199,
+      145,
+      97,
+      186,
+      121,
+      83
+     ],
+     "story": [
+      "Ирландский сеттер — под цвет кленовых листьев. Осенью его в парке почти не видно.",
+      "An Irish setter the colour of maple leaves — in autumn he nearly disappears in the park."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:dog_25"
+    },
+    {
+     "k": "dogs_18",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_18.jpg",
+     "t": [
+      "Сеттер в берёзовой роще",
+      "Setter in the Birch Grove"
+     ],
+     "w": 1024,
+     "h": 949,
+     "detail": 0.806,
+     "blank": 0.0,
+     "pal": [
+      141,
+      145,
+      138,
+      155,
+      161,
+      153,
+      89,
+      85,
+      55,
+      99,
+      99,
+      77
+     ],
+     "story": [
+      "Английский сеттер замер в стойке: где-то рядом в траве притаилась птица.",
+      "The English setter freezes on point: a bird is hiding somewhere in the grass."
+     ],
+     "license": "AI-generated (Google Gemini)",
+     "source": "gemini"
+    },
+    {
+     "k": "dogs_19",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_19.jpg",
+     "t": [
+      "Зенненхунд на альпийском лугу",
+      "Bernese Dog in an Alpine Meadow"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.809,
+     "blank": 0.0,
+     "pal": [
+      145,
+      155,
+      124,
+      140,
+      156,
+      139,
+      109,
+      104,
+      57,
+      121,
+      112,
+      69
+     ],
+     "story": [
+      "Бернских зенненхундов в Швейцарии держали на фермах: они возили тележки с молоком на рынок.",
+      "In Switzerland, Bernese mountain dogs worked on farms, pulling milk carts to market."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:dog_21"
+    },
+    {
+     "k": "dogs_20",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dogs_20.jpg",
+     "t": [
+      "Овчарка в походе",
+      "Shepherd at the Campsite"
+     ],
+     "w": 765,
+     "h": 1024,
+     "detail": 0.717,
+     "blank": 0.0,
+     "pal": [
+      112,
+      120,
+      122,
+      128,
+      110,
+      88,
+      123,
+      102,
+      78,
+      106,
+      80,
+      55
+     ],
+     "story": [
+      "Немецкая овчарка — отличный спутник в походе: она чутко сторожит палатку всю ночь.",
+      "A German shepherd makes a fine camping companion — it guards the tent all night long."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:dog_20_fix0"
+    }
+   ],
+   "levels": [
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_01",
+     "par": 61,
+     "rows": 8,
+     "seed": 2700392
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_20",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 63,
+     "rot": 3,
+     "rows": 8,
+     "seed": 2708311,
+     "twins": [
+      9,
+      11
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_14",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 71,
+     "rot": 2,
+     "rows": 9,
+     "seed": 2716230,
+     "twins": [
+      2,
+      4
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_16",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 74,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2724149,
+     "twins": [
+      12,
+      23
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dogs_09",
+     "limit": 134,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 65,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2732068,
+     "trial": true,
+     "twins": [
+      24,
+      65
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_12",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 64,
+     "rows": 8,
+     "seed": 2739987,
+     "twins": [
+      9,
+      11
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_07",
+     "par": 66,
+     "rot": 3,
+     "rows": 8,
+     "seed": 2747906
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_05",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 69,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2755825
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_08",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 74,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2763744
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dogs_03",
+     "limit": 140,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 68,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2771663,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_06",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 61,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2779582
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_15",
+     "par": 71,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2787501
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_11",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 71,
+     "rows": 9,
+     "seed": 2795420
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_04",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 72,
+     "rows": 9,
+     "seed": 2803339
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dogs_19",
+     "limit": 134,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 65,
+     "rows": 9,
+     "seed": 2811258,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dogs_17",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 60,
+     "rows": 8,
+     "seed": 2819177,
+     "twins": [
+      10,
+      13
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_02",
+     "par": 70,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2827096,
+     "twins": [
+      0,
+      11
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_18",
+     "par": 73,
+     "rows": 9,
+     "seed": 2835015
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dogs_13",
+     "par": 71,
+     "rows": 9,
+     "seed": 2842934
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dogs_10",
+     "limit": 132,
+     "par": 64,
+     "rows": 9,
+     "seed": 2850853,
+     "trial": true
+    }
+   ]
+  },
+  {
+   "id": "dutch",
+   "title": [
+    "Голландцы",
+    "Dutch Masters"
+   ],
+   "music": "winter",
+   "hall": [
+    "navy",
+    "marble",
+    "walnut"
+   ],
+   "pictures": [
+    {
+     "k": "dutch_01",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_01.jpg",
+     "t": [
+      "Пейзаж на закате · ван дер Нер",
+      "Landscape at Sunset · van der Neer"
+     ],
+     "w": 1024,
+     "h": 723,
+     "detail": 0.341,
+     "blank": 0.067,
+     "pal": [
+      130,
+      130,
+      105,
+      120,
+      117,
+      95,
+      62,
+      52,
+      34,
+      67,
+      58,
+      39
+     ],
+     "story": [
+      "Арт ван дер Нер, 1650-е. Он прославился вечерними и лунными пейзажами — небо у него светится над тихой рекой.",
+      "Aert van der Neer, 1650s. He was famous for evening and moonlit scenes — his skies glow above quiet rivers."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437191"
+    },
+    {
+     "k": "dutch_02",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_02.jpg",
+     "t": [
+      "Пейзаж с домиком · де Молейн",
+      "Landscape with a Cottage · de Molijn"
+     ],
+     "w": 1024,
+     "h": 694,
+     "detail": 0.216,
+     "blank": 0.167,
+     "pal": [
+      122,
+      126,
+      109,
+      139,
+      144,
+      130,
+      68,
+      57,
+      30,
+      85,
+      77,
+      52
+     ],
+     "story": [
+      "Питер де Молейн, 1629. Песчаная дюна, домик и облака — простой голландский сюжет, который вдруг стал искусством.",
+      "Pieter de Molijn, 1629. A sandy dune, a cottage and clouds — a plain Dutch motif that suddenly became art."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437102"
+    },
+    {
+     "k": "dutch_03",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_03.jpg",
+     "t": [
+      "Лесистая равнина · Конинк",
+      "An Extensive Wooded Landscape · Koninck"
+     ],
+     "w": 1024,
+     "h": 758,
+     "detail": 0.55,
+     "blank": 0.0,
+     "pal": [
+      139,
+      142,
+      132,
+      136,
+      139,
+      134,
+      80,
+      72,
+      52,
+      93,
+      89,
+      68
+     ],
+     "story": [
+      "Филипс Конинк, 1670-е. Мастер панорам: половину картины занимает небо, а земля уходит к горизонту полосами.",
+      "Philips Koninck, 1670s. A master of panoramas: the sky fills half the canvas and the land runs to the horizon in bands."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436831"
+    },
+    {
+     "k": "dutch_04",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_04.jpg",
+     "t": [
+      "Панорама с усадьбой · Конинк",
+      "Panoramic Landscape · Koninck"
+     ],
+     "w": 1024,
+     "h": 848,
+     "detail": 0.363,
+     "blank": 0.0,
+     "pal": [
+      173,
+      167,
+      146,
+      145,
+      146,
+      133,
+      66,
+      64,
+      52,
+      75,
+      74,
+      60
+     ],
+     "story": [
+      "Филипс Конинк, около 1649. Плоская Голландия с высоты — дороги, рощи, реки и крошечные фигурки путников.",
+      "Philips Koninck, c. 1649. Flat Holland from above — roads, groves, rivers and tiny travellers."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436830"
+    },
+    {
+     "k": "dutch_05",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_05.jpg",
+     "t": [
+      "Бегство в Египет · Кёйп",
+      "The Flight into Egypt · Cuyp"
+     ],
+     "w": 1024,
+     "h": 807,
+     "detail": 0.24,
+     "blank": 0.1,
+     "pal": [
+      162,
+      150,
+      130,
+      108,
+      103,
+      83,
+      123,
+      103,
+      75,
+      61,
+      42,
+      23
+     ],
+     "story": [
+      "Альберт Кёйп, около 1650. Библейский сюжет в золотом свете — тёплое сияние стало фирменным знаком Кёйпа.",
+      "Aelbert Cuyp, c. 1650. A Bible story bathed in golden light — that warm glow became Cuyp's signature."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436061"
+    },
+    {
+     "k": "dutch_06",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_06.jpg",
+     "t": [
+      "Зимний пейзаж с конькобежцами · ван ден Берге",
+      "Winter Landscape with Skaters · van den Berghe"
+     ],
+     "w": 1024,
+     "h": 617,
+     "detail": 0.528,
+     "blank": 0.033,
+     "pal": [
+      128,
+      115,
+      99,
+      124,
+      108,
+      93,
+      79,
+      68,
+      58,
+      101,
+      88,
+      75
+     ],
+     "story": [
+      "Христоффел ван ден Берге, около 1615–1620. Голландцы обожали лёд: на замёрзшей реке катаются все — от детей до знатных господ.",
+      "Christoffel van den Berghe, c. 1615–20. The Dutch loved the ice: everyone skates on the frozen river, from children to gentry."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/438373"
+    },
+    {
+     "k": "dutch_07",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_07.jpg",
+     "t": [
+      "Пастушки с коровами · Кёйп",
+      "Young Herdsmen with Cows · Cuyp"
+     ],
+     "w": 1024,
+     "h": 869,
+     "detail": 0.352,
+     "blank": 0.067,
+     "pal": [
+      164,
+      162,
+      132,
+      123,
+      126,
+      114,
+      110,
+      94,
+      62,
+      71,
+      61,
+      43
+     ],
+     "story": [
+      "Альберт Кёйп, около 1655–1660. Коровы на берегу реки в вечернем свете — Кёйпа называли голландским Клодом Лорреном.",
+      "Aelbert Cuyp, c. 1655–60. Cows by the river in evening light — Cuyp was called the Dutch Claude Lorrain."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436064"
+    },
+    {
+     "k": "dutch_08",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_08.jpg",
+     "t": [
+      "Букет в бокале · Босхарт",
+      "Bouquet of Flowers in a Roemer · Bosschaert"
+     ],
+     "w": 705,
+     "h": 1024,
+     "detail": 0.475,
+     "blank": 0.0,
+     "pal": [
+      96,
+      106,
+      104,
+      94,
+      100,
+      97,
+      97,
+      99,
+      83,
+      83,
+      84,
+      75
+     ],
+     "story": [
+      "Амброзиус Босхарт Старший, около 1620. Тюльпаны, розы и ирисы цветут в разное время — такой букет можно собрать только на картине.",
+      "Ambrosius Bosschaert the Elder, c. 1620. Tulips, roses and irises bloom in different seasons — such a bouquet exists only in paint."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/922227"
+    },
+    {
+     "k": "dutch_09",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_09.jpg",
+     "t": [
+      "Пшеничные поля · Рёйсдал",
+      "Wheat Fields · Ruisdael"
+     ],
+     "w": 1024,
+     "h": 793,
+     "detail": 0.403,
+     "blank": 0.0,
+     "pal": [
+      113,
+      118,
+      117,
+      119,
+      116,
+      105,
+      83,
+      77,
+      62,
+      92,
+      83,
+      65
+     ],
+     "story": [
+      "Якоб ван Рёйсдал, около 1670. Величайший пейзажист Голландии: дорога между полями и огромное летнее небо.",
+      "Jacob van Ruisdael, c. 1670. Holland's greatest landscape painter: a road between fields under a vast summer sky."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437549"
+    },
+    {
+     "k": "dutch_10",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_10.jpg",
+     "t": [
+      "Паром у Горинхема · С. ван Рёйсдал",
+      "Ferry near Gorinchem · S. van Ruysdael"
+     ],
+     "w": 1024,
+     "h": 814,
+     "detail": 0.359,
+     "blank": 0.067,
+     "pal": [
+      126,
+      123,
+      111,
+      150,
+      152,
+      148,
+      72,
+      62,
+      44,
+      117,
+      110,
+      93
+     ],
+     "story": [
+      "Саломон ван Рёйсдал, 1646. Дядя знаменитого Якоба — он писал реки, паромы и деревья над водой.",
+      "Salomon van Ruysdael, 1646. Uncle of the famous Jacob — he painted rivers, ferries and trees leaning over the water."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437589"
+    },
+    {
+     "k": "dutch_11",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_11.jpg",
+     "t": [
+      "Пастухи с дудочками · Кёйп",
+      "Piping Shepherds · Cuyp"
+     ],
+     "w": 1024,
+     "h": 774,
+     "detail": 0.417,
+     "blank": 0.0,
+     "pal": [
+      143,
+      137,
+      122,
+      128,
+      119,
+      101,
+      135,
+      122,
+      98,
+      109,
+      91,
+      67
+     ],
+     "story": [
+      "Альберт Кёйп, около 1643–1644. Пастухи отдыхают на пригорке, рядом пасётся стадо — тихий солнечный день.",
+      "Aelbert Cuyp, c. 1643–44. Shepherds rest on a knoll beside their flock — a quiet sunny day."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436062"
+    },
+    {
+     "k": "dutch_12",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_12.jpg",
+     "t": [
+      "Вид Алкмара · С. ван Рёйсдал",
+      "View of Alkmaar · S. van Ruysdael"
+     ],
+     "w": 1024,
+     "h": 646,
+     "detail": 0.257,
+     "blank": 0.067,
+     "pal": [
+      115,
+      115,
+      97,
+      135,
+      137,
+      119,
+      82,
+      67,
+      46,
+      112,
+      104,
+      81
+     ],
+     "story": [
+      "Саломон ван Рёйсдал. Над городом высится собор, по реке скользят лодки, у берега — мельница.",
+      "Salomon van Ruysdael. The great church rises over the town, boats glide on the river, a windmill stands by the bank."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437590"
+    },
+    {
+     "k": "dutch_13",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_13.jpg",
+     "t": [
+      "Скотный двор · ван Борссом",
+      "Barnyard Scene · van Borssom"
+     ],
+     "w": 1024,
+     "h": 764,
+     "detail": 0.208,
+     "blank": 0.067,
+     "pal": [
+      112,
+      115,
+      107,
+      98,
+      100,
+      94,
+      70,
+      59,
+      42,
+      46,
+      32,
+      21
+     ],
+     "story": [
+      "Антони ван Борссом, около 1650–1655. Корова, свиньи и хозяйка у ворот фермы — голландцы любили будничные сцены.",
+      "Anthonie van Borssom, c. 1650–55. A cow, pigs and a farmwife at the gate — the Dutch loved everyday scenes."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/435723"
+    },
+    {
+     "k": "dutch_14",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_14.jpg",
+     "t": [
+      "Ловля угря · С. ван Рёйсдал",
+      "Drawing the Eel · S. van Ruysdael"
+     ],
+     "w": 1024,
+     "h": 728,
+     "detail": 0.299,
+     "blank": 0.033,
+     "pal": [
+      161,
+      162,
+      153,
+      162,
+      166,
+      161,
+      140,
+      127,
+      105,
+      113,
+      95,
+      73
+     ],
+     "story": [
+      "Саломон ван Рёйсдал, начало 1650-х. Старинная забава: всадники на скаку пытаются сорвать угря, подвешенного над водой.",
+      "Salomon van Ruysdael, early 1650s. An old pastime: riders at a gallop try to grab an eel hung over the water."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437588"
+    },
+    {
+     "k": "dutch_15",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_15.jpg",
+     "t": [
+      "Рыбачьи лодки · С. ван Рёйсдал",
+      "Fishing Boats on a River · S. van Ruysdael"
+     ],
+     "w": 1024,
+     "h": 693,
+     "detail": 0.274,
+     "blank": 0.0,
+     "pal": [
+      99,
+      89,
+      73,
+      107,
+      99,
+      84,
+      82,
+      69,
+      54,
+      115,
+      102,
+      83
+     ],
+     "story": [
+      "Саломон ван Рёйсдал, начало 1660-х. Паруса отражаются в спокойной воде, рыбаки выбирают сети.",
+      "Salomon van Ruysdael, early 1660s. Sails reflected in calm water as fishermen haul in their nets."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/438380"
+    },
+    {
+     "k": "dutch_16",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_16.jpg",
+     "t": [
+      "Забавы на льду · ван дер Нер",
+      "Sports on a Frozen River · van der Neer"
+     ],
+     "w": 1024,
+     "h": 676,
+     "detail": 0.453,
+     "blank": 0.0,
+     "pal": [
+      92,
+      82,
+      71,
+      139,
+      123,
+      105,
+      100,
+      89,
+      73,
+      107,
+      94,
+      77
+     ],
+     "story": [
+      "Арт ван дер Нер, около 1660. Коньки, санки и игра в колф — предок гольфа — на замёрзшей реке под закатным небом.",
+      "Aert van der Neer, c. 1660. Skates, sledges and kolf — an ancestor of golf — on a frozen river at sunset."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437192"
+    },
+    {
+     "k": "dutch_17",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_17.jpg",
+     "t": [
+      "Яхта в штиль · ван де Капелле",
+      "A State Yacht in Calm Water · van de Cappelle"
+     ],
+     "w": 1024,
+     "h": 776,
+     "detail": 0.303,
+     "blank": 0.067,
+     "pal": [
+      173,
+      155,
+      130,
+      173,
+      159,
+      134,
+      130,
+      108,
+      81,
+      109,
+      86,
+      62
+     ],
+     "story": [
+      "Ян ван де Капелле, около 1660. Богатый красильщик и художник-самоучка — он писал море в полный штиль, с отражениями парусов.",
+      "Jan van de Cappelle, c. 1660. A wealthy dyer and self-taught painter, he loved the sea at dead calm, sails mirrored in the water."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/435842"
+    },
+    {
+     "k": "dutch_18",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_18.jpg",
+     "t": [
+      "Девушка с кувшином · Вермеер",
+      "Young Woman with a Water Pitcher · Vermeer"
+     ],
+     "w": 910,
+     "h": 1024,
+     "detail": 0.309,
+     "blank": 0.0,
+     "pal": [
+      116,
+      110,
+      97,
+      87,
+      82,
+      68,
+      63,
+      62,
+      57,
+      58,
+      52,
+      48
+     ],
+     "story": [
+      "Ян Вермеер, около 1662. Свет из окна, синее и белое — первая картина Вермеера, попавшая в Америку.",
+      "Johannes Vermeer, c. 1662. Window light, blue and white — the first Vermeer ever to reach America."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/437881"
+    },
+    {
+     "k": "dutch_19",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_19.jpg",
+     "t": [
+      "Сцена во дворе · де Йонг",
+      "Scene in a Courtyard · de Jongh"
+     ],
+     "w": 1024,
+     "h": 843,
+     "detail": 0.466,
+     "blank": 0.0,
+     "pal": [
+      113,
+      107,
+      98,
+      96,
+      79,
+      57,
+      76,
+      57,
+      36,
+      85,
+      71,
+      49
+     ],
+     "story": [
+      "Людольф де Йонг, начало 1660-х. Солнечный дворик, служанка и дети — голландский дом изнутри.",
+      "Ludolf de Jongh, early 1660s. A sunny courtyard, a maid and children — a Dutch home from the inside."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436784"
+    },
+    {
+     "k": "dutch_20",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/dutch_20.jpg",
+     "t": [
+      "Дворец Хёйс-тен-Бос · ван дер Хейден",
+      "Huis ten Bosch Palace · van der Heyden"
+     ],
+     "w": 1024,
+     "h": 734,
+     "detail": 0.186,
+     "blank": 0.0,
+     "pal": [
+      121,
+      140,
+      144,
+      128,
+      136,
+      130,
+      85,
+      82,
+      70,
+      54,
+      50,
+      41
+     ],
+     "story": [
+      "Ян ван дер Хейден, около 1668–1670. Художник ещё и изобретатель: он усовершенствовал пожарный насос и уличные фонари Амстердама.",
+      "Jan van der Heyden, c. 1668–70. Also an inventor: he improved the fire engine and Amsterdam's street lighting."
+     ],
+     "license": "Public domain (The Met Open Access, CC0)",
+     "source": "https://www.metmuseum.org/art/collection/search/436648"
+    }
+   ],
+   "levels": [
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dutch_01",
+     "par": 59,
+     "rot": 2,
+     "rows": 8,
+     "seed": 2858772
+    },
+    {
+     "cols": 7,
+     "dust": 9,
+     "key": "dutch_02",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 32,
+     "rot": 2,
+     "rows": 5,
+     "seed": 2866691
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_03",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 66,
+     "rows": 9,
+     "seed": 2874610
+    },
+    {
+     "cols": 8,
+     "key": "dutch_06",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 62,
+     "rows": 9,
+     "seed": 2882529,
+     "twins": [
+      5,
+      7
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dutch_08",
+     "limit": 132,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 64,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2890448,
+     "trial": true,
+     "twins": [
+      1,
+      5
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 16,
+     "key": "dutch_20",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 61,
+     "rot": 1,
+     "rows": 8,
+     "seed": 2898367
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_19",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 71,
+     "rot": 2,
+     "rows": 9,
+     "seed": 2906286
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_16",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 75,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2914205
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_11",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 70,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2922124
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dutch_09",
+     "limit": 132,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 64,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2930043,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 14,
+     "key": "dutch_13",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 54,
+     "rot": 3,
+     "rows": 7,
+     "seed": 2937962
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_04",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 75,
+     "rot": 3,
+     "rows": 9,
+     "seed": 2945881
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_10",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 71,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2953800
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_07",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 69,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2961719
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "dutch_18",
+     "limit": 126,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 61,
+     "rot": 1,
+     "rows": 9,
+     "seed": 2969638,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "key": "dutch_17",
+     "par": 62,
+     "rows": 9,
+     "seed": 2977557
+    },
+    {
+     "cols": 8,
+     "key": "dutch_14",
+     "par": 43,
+     "rows": 7,
+     "seed": 2985476
+    },
+    {
+     "cols": 8,
+     "key": "dutch_15",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 60,
+     "rows": 9,
+     "seed": 2993395
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "dutch_12",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 70,
+     "rows": 9,
+     "seed": 3001314
+    },
+    {
+     "cols": 5,
+     "dust": 3,
+     "key": "dutch_05",
+     "limit": 40,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 18,
+     "rows": 5,
+     "seed": 3009233,
+     "trial": true,
+     "twins": [
+      5,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "title": [
+    "Природа мира",
+    "Wonders of Nature"
+   ],
+   "music": "space",
+   "hall": [
+    "emerald",
+    "oak",
+    "white"
+   ],
+   "pictures": [
+    {
+     "k": "nature_01",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_01.jpg",
+     "t": [
+      "Водопад в джунглях",
+      "Jungle Waterfall"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.862,
+     "blank": 0.0,
+     "pal": [
+      106,
+      116,
+      90,
+      59,
+      74,
+      54,
+      98,
+      128,
+      101,
+      72,
+      118,
+      99
+     ],
+     "story": [
+      "В тропическом лесу дождь идёт почти каждый день — поэтому водопады здесь не пересыхают круглый год.",
+      "It rains almost daily in the rainforest — so its waterfalls flow all year round."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_01"
+    },
+    {
+     "k": "nature_02",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_02.jpg",
+     "t": [
+      "Красный каньон",
+      "Red Canyon"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.837,
+     "blank": 0.0,
+     "pal": [
+      149,
+      96,
+      65,
+      126,
+      98,
+      92,
+      95,
+      60,
+      46,
+      82,
+      66,
+      63
+     ],
+     "story": [
+      "Река миллионы лет прорезала песчаник — каждый слой в стене каньона хранит свою эпоху.",
+      "Over millions of years the river cut through the sandstone — every layer in the wall is its own era."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_02"
+    },
+    {
+     "k": "nature_03",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_03.jpg",
+     "t": [
+      "Горное озеро",
+      "Alpine Lake"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.762,
+     "blank": 0.0,
+     "pal": [
+      103,
+      136,
+      140,
+      100,
+      132,
+      142,
+      44,
+      147,
+      147,
+      71,
+      153,
+      154
+     ],
+     "story": [
+      "Бирюзовый цвет горным озёрам дают мельчайшие частицы камня, которые приносят талые воды ледников.",
+      "Alpine lakes get their turquoise colour from fine rock dust carried down by glacial meltwater."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_03"
+    },
+    {
+     "k": "nature_04",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_04.jpg",
+     "t": [
+      "Тюльпановые поля",
+      "Tulip Fields"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.732,
+     "blank": 0.0,
+     "pal": [
+      192,
+      130,
+      88,
+      196,
+      140,
+      99,
+      113,
+      51,
+      32,
+      112,
+      66,
+      33
+     ],
+     "story": [
+      "Тюльпаны пришли в Европу из Турции, а в XVII веке в Голландии луковица могла стоить как дом.",
+      "Tulips came to Europe from Turkey, and in 17th-century Holland a single bulb could cost as much as a house."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_04"
+    },
+    {
+     "k": "nature_05",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_05.jpg",
+     "t": [
+      "Рисовые террасы",
+      "Rice Terraces"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.738,
+     "blank": 0.0,
+     "pal": [
+      159,
+      174,
+      170,
+      150,
+      160,
+      130,
+      79,
+      106,
+      47,
+      89,
+      117,
+      38
+     ],
+     "story": [
+      "Террасы на склонах строят веками — вода переливается с уступа на уступ и поит весь склон.",
+      "Hillside terraces take centuries to build — water spills from step to step and feeds the whole slope."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_05"
+    },
+    {
+     "k": "nature_06",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_06.jpg",
+     "t": [
+      "Тропическая лагуна",
+      "Tropical Lagoon"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.797,
+     "blank": 0.0,
+     "pal": [
+      101,
+      174,
+      177,
+      82,
+      158,
+      158,
+      123,
+      210,
+      199,
+      154,
+      181,
+      158
+     ],
+     "story": [
+      "Белый песок на таких пляжах — это перетёртые волнами кораллы и ракушки.",
+      "The white sand of such beaches is coral and shells ground fine by the waves."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_07"
+    },
+    {
+     "k": "nature_07",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_07.jpg",
+     "t": [
+      "Лаванда и подсолнухи",
+      "Lavender and Sunflowers"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.61,
+     "blank": 0.0,
+     "pal": [
+      136,
+      165,
+      184,
+      139,
+      170,
+      192,
+      104,
+      79,
+      61,
+      86,
+      68,
+      55
+     ],
+     "story": [
+      "Лаванда и подсолнухи цветут в одно время — в середине лета поля становятся сине-жёлтыми.",
+      "Lavender and sunflowers bloom at the same time — in midsummer the fields turn blue and gold."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_10"
+    },
+    {
+     "k": "nature_08",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_08.jpg",
+     "t": [
+      "Коралловый риф",
+      "Coral Reef"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.708,
+     "blank": 0.0,
+     "pal": [
+      32,
+      120,
+      139,
+      44,
+      135,
+      147,
+      106,
+      110,
+      102,
+      104,
+      98,
+      82
+     ],
+     "story": [
+      "Кораллы — это колонии крошечных животных. Рифы занимают меньше процента дна океана, но дают дом четверти морских видов.",
+      "Corals are colonies of tiny animals. Reefs cover under one percent of the ocean floor yet shelter a quarter of marine species."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_13"
+    },
+    {
+     "k": "nature_09",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_09.jpg",
+     "t": [
+      "Фьорд с водопадом",
+      "Fjord with a Waterfall"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.696,
+     "blank": 0.0,
+     "pal": [
+      102,
+      122,
+      114,
+      88,
+      107,
+      89,
+      45,
+      87,
+      93,
+      32,
+      66,
+      75
+     ],
+     "story": [
+      "Фьорды прорезали ледники: когда лёд растаял, в глубокие долины пришло море.",
+      "Fjords were carved by glaciers: when the ice melted, the sea flowed into the deep valleys."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_14"
+    },
+    {
+     "k": "nature_10",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_10.jpg",
+     "t": [
+      "Кленовая осень",
+      "Maple Autumn"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.751,
+     "blank": 0.0,
+     "pal": [
+      154,
+      114,
+      112,
+      171,
+      139,
+      124,
+      97,
+      31,
+      24,
+      149,
+      75,
+      43
+     ],
+     "story": [
+      "Красный цвет клёнам дают вещества, которые листья вырабатывают осенью, когда уходит зелёный хлорофилл.",
+      "Maples turn red from pigments their leaves make in autumn as the green chlorophyll fades."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_15"
+    },
+    {
+     "k": "nature_11",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_11.jpg",
+     "t": [
+      "Травертиновые террасы",
+      "Travertine Terraces"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.746,
+     "blank": 0.0,
+     "pal": [
+      136,
+      145,
+      147,
+      165,
+      181,
+      188,
+      117,
+      181,
+      204,
+      148,
+      197,
+      206
+     ],
+     "story": [
+      "Белые чаши строит сама вода: горячие источники оставляют на склоне известь слой за слоем.",
+      "The water builds these white basins itself: hot springs leave lime on the slope layer after layer."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_16"
+    },
+    {
+     "k": "nature_12",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_12.jpg",
+     "t": [
+      "Радужные горы",
+      "Rainbow Mountains"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.406,
+     "blank": 0.0,
+     "pal": [
+      146,
+      153,
+      147,
+      138,
+      165,
+      177,
+      116,
+      65,
+      23,
+      88,
+      50,
+      23
+     ],
+     "story": [
+      "Полосы на склонах — это разные минералы: железо даёт красный, а сера — жёлтый цвет.",
+      "The stripes are different minerals: iron makes the reds, sulphur the yellows."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_18"
+    },
+    {
+     "k": "nature_13",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_13.jpg",
+     "t": [
+      "Сакура над рекой",
+      "Cherry Blossoms over the River"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.917,
+     "blank": 0.0,
+     "pal": [
+      187,
+      160,
+      164,
+      203,
+      184,
+      191,
+      123,
+      100,
+      80,
+      134,
+      114,
+      110
+     ],
+     "story": [
+      "Сакура цветёт всего неделю-две, и в Японии за её цветением следят по всей стране.",
+      "Cherry blossoms last only a week or two, and in Japan the whole country follows their bloom."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_19"
+    },
+    {
+     "k": "nature_14",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_14.jpg",
+     "t": [
+      "Ручей в дождевом лесу",
+      "Rainforest Stream"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.861,
+     "blank": 0.0,
+     "pal": [
+      92,
+      102,
+      59,
+      77,
+      87,
+      49,
+      86,
+      90,
+      60,
+      86,
+      92,
+      66
+     ],
+     "story": [
+      "Во влажном лесу мох покрывает всё: камни, корни и стволы — здесь он растёт круглый год.",
+      "In the wet forest moss covers everything — rocks, roots and trunks — and grows all year round."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_20"
+    },
+    {
+     "k": "nature_15",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_15.jpg",
+     "t": [
+      "Люпины у озера",
+      "Lupins by the Lake"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.72,
+     "blank": 0.0,
+     "pal": [
+      139,
+      138,
+      132,
+      180,
+      169,
+      158,
+      71,
+      76,
+      63,
+      98,
+      90,
+      56
+     ],
+     "story": [
+      "Люпины неприхотливы и сами удобряют почву — их пёстрые поля встречаются от Исландии до Новой Зеландии.",
+      "Lupins are hardy and enrich the soil themselves — their bright fields grow from Iceland to New Zealand."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_24"
+    },
+    {
+     "k": "nature_16",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_16.jpg",
+     "t": [
+      "Карстовые скалы",
+      "Karst Peaks"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.741,
+     "blank": 0.033,
+     "pal": [
+      131,
+      145,
+      137,
+      131,
+      146,
+      144,
+      122,
+      154,
+      96,
+      112,
+      138,
+      98
+     ],
+     "story": [
+      "Такие скалы-башни — остатки древнего морского дна, которое дожди и реки размывали миллионы лет.",
+      "These tower peaks are remains of an ancient sea floor, worn down by rain and rivers over millions of years."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_25"
+    },
+    {
+     "k": "nature_17",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_17.jpg",
+     "t": [
+      "Цветущая пустыня",
+      "Desert in Bloom"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.862,
+     "blank": 0.0,
+     "pal": [
+      146,
+      117,
+      82,
+      129,
+      107,
+      81,
+      103,
+      72,
+      47,
+      94,
+      65,
+      47
+     ],
+     "story": [
+      "После редких дождей пустыня за несколько дней покрывается цветами — семена ждут этого годами.",
+      "After a rare rain the desert bursts into flower within days — the seeds wait for it for years."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_26"
+    },
+    {
+     "k": "nature_18",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_18.jpg",
+     "t": [
+      "Маки и васильки",
+      "Poppies and Cornflowers"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.752,
+     "blank": 0.0,
+     "pal": [
+      157,
+      127,
+      99,
+      161,
+      126,
+      97,
+      91,
+      66,
+      53,
+      86,
+      65,
+      56
+     ],
+     "story": [
+      "Маки и васильки — спутники полей: они растут там, где землю пашут.",
+      "Poppies and cornflowers follow the farmer: they thrive where the soil is ploughed."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_29"
+    },
+    {
+     "k": "nature_19",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_19.jpg",
+     "t": [
+      "Радуга в ущелье",
+      "Rainbow in the Gorge"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.833,
+     "blank": 0.0,
+     "pal": [
+      125,
+      123,
+      88,
+      109,
+      109,
+      87,
+      101,
+      106,
+      79,
+      116,
+      119,
+      94
+     ],
+     "story": [
+      "В брызгах водопада радуга появляется, когда солнце светит за спиной у смотрящего.",
+      "A rainbow appears in a waterfall's spray when the sun is behind the viewer."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_30"
+    },
+    {
+     "k": "nature_20",
+     "u": "https://vvsaydzhanov.github.io/fragments-catalog/shuffle/chapters/nature_20.jpg",
+     "t": [
+      "Щелевой каньон",
+      "Slot Canyon"
+     ],
+     "w": 769,
+     "h": 1024,
+     "detail": 0.643,
+     "blank": 0.0,
+     "pal": [
+      136,
+      61,
+      38,
+      183,
+      84,
+      43,
+      159,
+      80,
+      56,
+      153,
+      64,
+      37
+     ],
+     "story": [
+      "Узкие каньоны вырезали внезапные паводки: вода с песком отполировала камень волнами.",
+      "Narrow slot canyons were carved by flash floods: sand-laden water polished the rock into waves."
+     ],
+     "license": "AI-generated (FLUX.2 klein 4B, Apache-2.0)",
+     "source": "flux:nat_32"
+    }
+   ],
+   "levels": [
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_01",
+     "par": 71,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3017152,
+     "twins": [
+      50,
+      54
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_13",
+     "par": 68,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3025071,
+     "twins": [
+      2,
+      4
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_17",
+     "par": 64,
+     "rows": 9,
+     "seed": 3032990,
+     "twins": [
+      38,
+      64
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_14",
+     "par": 67,
+     "rows": 9,
+     "seed": 3040909,
+     "twins": [
+      14,
+      41
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "nature_02",
+     "limit": 134,
+     "par": 65,
+     "rot": 3,
+     "rows": 9,
+     "seed": 3048828,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_19",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 73,
+     "rot": 3,
+     "rows": 9,
+     "seed": 3056747
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_06",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 75,
+     "rot": 3,
+     "rows": 9,
+     "seed": 3064666
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_03",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 73,
+     "rot": 1,
+     "rows": 9,
+     "seed": 3072585
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_18",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 70,
+     "rot": 1,
+     "rows": 9,
+     "seed": 3080504
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "nature_10",
+     "limit": 136,
+     "lock_n": 5,
+     "locks": 2,
+     "par": 66,
+     "rot": 1,
+     "rows": 9,
+     "seed": 3088423,
+     "trial": true
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_11",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 72,
+     "rows": 9,
+     "seed": 3096342
+    },
+    {
+     "cols": 8,
+     "key": "nature_16",
+     "lock_n": 5,
+     "locks": 2,
+     "par": 62,
+     "rows": 9,
+     "seed": 3104261
+    },
+    {
+     "cols": 8,
+     "key": "nature_05",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 60,
+     "rows": 9,
+     "seed": 3112180
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_04",
+     "lock_n": 5,
+     "locks": 1,
+     "par": 66,
+     "rows": 9,
+     "seed": 3120099
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "nature_15",
+     "limit": 132,
+     "par": 64,
+     "rot": 1,
+     "rows": 9,
+     "seed": 3128018,
+     "trial": true,
+     "twins": [
+      4,
+      6
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_08",
+     "par": 72,
+     "rows": 9,
+     "seed": 3135937,
+     "twins": [
+      3,
+      5
+     ]
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_09",
+     "par": 73,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3143856
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_20",
+     "par": 75,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3151775
+    },
+    {
+     "cols": 8,
+     "dust": 18,
+     "key": "nature_07",
+     "par": 72,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3159694
+    },
+    {
+     "cols": 8,
+     "dust": 3,
+     "key": "nature_12",
+     "limit": 140,
+     "lock_n": 5,
+     "locks": 1,
+     "par": 68,
+     "rot": 2,
+     "rows": 9,
+     "seed": 3167613,
+     "trial": true
+    }
+   ]
+  }
+ ]
+}
