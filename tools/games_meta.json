@@ -5,6 +5,8 @@
     {"id": "rasklad", "package": "com.lumen.rasklad", "name": ["Пасьянс Косынка", "Klondike Solitaire"], "sub": ["Косынка, Паук и Свободная ячейка", "Klondike, Spider and FreeCell"], "color": "2F7A5B"},
     {"id": "fragments", "package": "com.lumen.fragments", "name": ["Фрагменты", "Fragments"], "sub": ["Пазлы из картин великих художников", "Jigsaw puzzles of great paintings"], "color": "C4846A"},
     {"id": "peretasovka", "package": "com.lumen.peretasovka", "name": ["Собери картину", "Piece the Painting"], "sub": ["Пазлы из картин без интернета", "Offline art puzzles"], "color": "28365A"},
+    {"id": "slova", "package": "com.lumen.slova", "name": ["Игра в слова", "Word Game"], "sub": ["Слова из букв, филворд, слово дня", "Words from letters, word search, daily word"], "color": "D08A3C"},
+    {"id": "bolts", "package": "com.lumen.bolts", "name": ["Болты 3D", "Bolts 3D"], "sub": ["Открути винты и разложи по цветам", "Unscrew bolts and sort by color"], "color": "5C6B7A"},
     {"id": "proyavka", "package": "com.lumen.proyavka", "name": ["Проявка", "Proyavka"], "sub": ["Японские кроссворды", "Nonogram puzzles"], "color": "6BA8E8"},
     {"id": "devyatka", "package": "com.lumen.devyatka", "name": ["Девятка", "Devyatka"], "sub": ["Судоку", "Sudoku"], "color": "9C7FD1"},
     {"id": "babydiary", "package": "com.lumen.babydiary", "name": ["Дневник малыша", "Baby Diary"], "sub": ["Сон и кормление одним касанием", "Baby sleep and feeding log"], "color": "8E8CC7"}
