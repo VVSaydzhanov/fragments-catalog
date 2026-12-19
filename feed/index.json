@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-11-10 12:00",
- "count": 25780,
+ "updated": "2026-12-19 22:45",
+ "count": 25792,
  "shard": 200,
  "art": 2967,
  "photo": 21836,
- "gen": 977,
+ "gen": 989,
  "adult": 598,
  "groups": [
   {
@@ -52,6 +52,15 @@
   }
  ],
  "tags": [
+  {
+   "id": "newyear",
+   "group": "season",
+   "title": [
+    "Новый год",
+    "New Year"
+   ],
+   "count": 12
+  },
   {
    "id": "spring",
    "group": "season",
@@ -396,6 +405,17 @@
   }
  ],
  "presets": [
+  {
+   "id": "newyear",
+   "title": [
+    "Новый год",
+    "New Year"
+   ],
+   "tags": [
+    "newyear"
+   ],
+   "count": 12
+  },
   {
    "id": "winter_evening",
    "title": [
